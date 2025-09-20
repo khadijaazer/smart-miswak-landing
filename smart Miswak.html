@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMART MISWAK - السواك الذكي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Montserrat", sans-serif;
+      }
+      .glass-effect {
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.25);
+      }
+      .floating-animation {
+        animation: floating 3s ease-in-out infinite;
+      }
+      @keyframes floating {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #059669, #10b981, #34d399);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .modern-card {
+        backdrop-filter: blur(20px);
+        background: rgba(255, 255, 255, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .neon-glow {
+        box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+      }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-emerald-50 via-white to-green-50 text-gray-900">
+    
+    <!-- Modern Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-effect border-b border-white/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl flex items-center justify-center">
+              <i class="fas fa-leaf text-white text-lg"></i>
+            </div>
+            <span class="text-xl font-bold gradient-text">SMART MISWAK</span>
+          </div>
+          <div class="hidden md:flex items-center gap-6">
+            <a href="#hero" class="text-gray-700 hover:text-green-600 font-medium transition-colors">الرئيسية</a>
+            <a href="#features" class="text-gray-700 hover:text-green-600 font-medium transition-colors">المميزات</a>
+            <a href="#order-section" class="text-gray-700 hover:text-green-600 font-medium transition-colors">اطلب الآن</a>
+            <button onclick="document.getElementById('order-section').scrollIntoView({ behavior: 'smooth' })" 
+                    class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-6 py-2 rounded-full font-medium hover:shadow-lg transition-all duration-300 neon-glow">
+              اطلب الآن
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Enhanced Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center px-4 pt-16 bg-gradient-to-br from-green-50 via-white to-emerald-50 relative overflow-hidden">
+      <!-- Background Elements -->
+      <div class="absolute inset-0">
+        <div class="absolute top-20 right-20 w-32 h-32 bg-green-200/30 rounded-full blur-xl floating-animation"></div>
+        <div class="absolute bottom-20 left-20 w-48 h-48 bg-emerald-200/20 rounded-full blur-2xl floating-animation" style="animation-delay: 1s;"></div>
+        <div class="absolute top-1/2 left-1/3 w-24 h-24 bg-green-300/20 rounded-full blur-lg floating-animation" style="animation-delay: 2s;"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center relative z-10">
+        <!-- Enhanced Text Content -->
+        <div class="text-center lg:text-right space-y-8">
+          <div class="space-y-6">
+            <div class="inline-flex items-center gap-3 bg-gradient-to-r from-green-100 to-emerald-100 text-green-800 px-4 py-2 rounded-full text-sm font-medium shadow-lg">
+              <i class="fas fa-heart text-red-500"></i>
+              <span>منتج طبيعي 100%</span>
+              <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+            </div>
+
+            <h1 class="text-6xl lg:text-8xl font-black leading-tight">
+              <span class="gradient-text block">SMART</span>
+              <span class="text-gray-800 block">MISWAK</span>
+            </h1>
+
+            <p class="text-xl lg:text-2xl text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+              السواك الذكي هو ابتكار يجمع بين <span class="font-bold text-green-600">فوائد السواك الطبيعي</span> 
+              وتقنيات حديثة للعناية بالفم. مصنوع من مواد طبيعية 100%، 
+              يساعد على تنظيف الأسنان وإزالة البكتيريا.
+            </p>
+          </div>
+
+          <!-- Enhanced Rating -->
+          <div class="flex items-center justify-center lg:justify-end gap-3 p-4 bg-white/60 rounded-2xl backdrop-blur-sm shadow-lg max-w-md mx-auto lg:mx-0">
+            <div class="flex items-center gap-1 text-yellow-500 text-lg">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <span class="font-bold text-gray-800">4.9/5</span>
+            <span class="text-gray-600">(2,847 مراجعة)</span>
+          </div>
+
+          <!-- Enhanced Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-end">
+            <button onclick="document.getElementById('order-section').scrollIntoView({ behavior: 'smooth' })"
+                    class="group bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold py-4 px-8 rounded-2xl text-lg shadow-2xl hover:shadow-green-500/25 transition-all duration-300 transform hover:scale-105 neon-glow">
+              <i class="fas fa-shopping-cart ml-2 group-hover:animate-bounce"></i>
+              اطلب الآن
+            </button>
+            <button class="border-2 border-green-500 hover:bg-green-50 text-green-700 font-bold py-4 px-8 rounded-2xl text-lg backdrop-blur-sm bg-white/50 transition-all duration-300 hover:shadow-lg">
+              <i class="fas fa-info-circle ml-2"></i>
+              تعرف على المزيد
+            </button>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="grid grid-cols-3 gap-4 mt-8">
+            <div class="text-center p-4 bg-white/60 rounded-xl backdrop-blur-sm">
+              <i class="fas fa-shield-alt text-green-600 text-2xl mb-2"></i>
+              <div class="font-bold text-gray-800">ضمان الجودة</div>
+            </div>
+            <div class="text-center p-4 bg-white/60 rounded-xl backdrop-blur-sm">
+              <i class="fas fa-shipping-fast text-blue-600 text-2xl mb-2"></i>
+              <div class="font-bold text-gray-800">توصيل سريع</div>
+            </div>
+            <div class="text-center p-4 bg-white/60 rounded-xl backdrop-blur-sm">
+              <i class="fas fa-users text-purple-600 text-2xl mb-2"></i>
+              <div class="font-bold text-gray-800">+10K عميل</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enhanced Product Image -->
+        <div class="relative">
+          <div class="relative z-20 modern-card rounded-3xl p-8 shadow-2xl floating-animation">
+            <img
+              src="https://images.unsplash.com/photo-1634068966032-86ebf26f74c0?w=500"
+              alt="Smart Miswak"
+              class="w-full h-auto object-cover rounded-2xl"
+            />
+          </div>
+          
+          <!-- Floating Elements -->
+          <div class="absolute -top-6 -right-6 bg-gradient-to-r from-red-500 to-pink-500 text-white px-6 py-3 rounded-2xl text-sm font-bold shadow-2xl z-30 floating-animation">
+            <i class="fas fa-star ml-1"></i>
+            جديد!
+          </div>
+          
+          <div class="absolute -bottom-6 -left-6 bg-white px-6 py-4 rounded-2xl shadow-2xl border-2 border-green-200 z-30">
+            <div class="text-xs text-gray-500 mb-1">السعر الخاص</div>
+            <div class="font-black text-2xl gradient-text">2,000 دج</div>
+            <div class="text-xs text-red-500 line-through">3,000 دج</div>
+          </div>
+          
+          <!-- Background Glow -->
+          <div class="absolute -inset-8 bg-gradient-to-r from-green-400/20 to-emerald-400/20 rounded-3xl blur-2xl z-10"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern Features Section -->
+    <section id="features" class="py-20 px-4 bg-gradient-to-br from-white to-green-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-5xl font-bold mb-6 gradient-text">لماذا SMART MISWAK؟</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            اكتشف الفوائد المذهلة للسواك الذكي واستمتع بأسنان صحية ونظيفة بطريقة طبيعية
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="modern-card p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+            <div class="w-16 h-16 bg-gradient-to-r from-green-400 to-emerald-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i class="fas fa-leaf text-white text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-right">طبيعي 100%</h3>
+            <p class="text-gray-600 text-right leading-relaxed">مصنوع من أجود أنواع خشب الأراك الطبيعي، بدون مواد كيميائية ضارة</p>
+          </div>
+
+          <div class="modern-card p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+            <div class="w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i class="fas fa-shield-virus text-white text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-right">مضاد للبكتيريا</h3>
+            <p class="text-gray-600 text-right leading-relaxed">يحارب البكتيريا الضارة بشكل طبيعي ويحمي اللثة من الالتهابات</p>
+          </div>
+
+          <div class="modern-card p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
+            <div class="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i class="fas fa-star text-white text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-right">تبييض طبيعي</h3>
+            <p class="text-gray-600 text-right leading-relaxed">يزيل التصبغات ويبيض الأسنان بطريقة آمنة وطبيعية</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Order Form Section -->
+    <section
+      id="order-section"
+      class="py-20 px-4 bg-gradient-to-br from-green-50 via-white to-emerald-50 relative overflow-hidden"
+    >
+      <!-- Background Pattern -->
+      <div class="absolute inset-0 opacity-5">
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 20% 50%, #10b981 0%, transparent 50%), radial-gradient(circle at 80% 20%, #059669 0%, transparent 50%), radial-gradient(circle at 40% 80%, #34d399 0%, transparent 50%);"></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-16">
+          <div class="inline-flex items-center gap-3 bg-gradient-to-r from-red-100 to-pink-100 text-red-800 px-6 py-3 rounded-full text-lg font-bold mb-6 shadow-lg">
+            <i class="fas fa-fire animate-pulse"></i>
+            <span>عرض محدود - خصم 30%</span>
+            <i class="fas fa-clock"></i>
+          </div>
+          <h2 class="text-5xl font-bold mb-6">
+            اطلب <span class="gradient-text">SMART MISWAK</span> الآن
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            احصل على السواك الذكي مع التوصيل المجاني لكامل التراب الوطني
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Enhanced Order Form -->
+          <div class="modern-card rounded-3xl shadow-2xl overflow-hidden">
+            <div class="bg-gradient-to-r from-green-600 to-emerald-600 text-white p-8 text-center">
+              <i class="fas fa-shopping-bag text-4xl mb-4"></i>
+              <h3 class="text-3xl font-bold mb-2">نموذج الطلب</h3>
+              <p class="text-green-100">املأ البيانات للحصول على المنتج</p>
+            </div>
+
+            <div class="p-8">
+              <form id="orderForm" class="space-y-6">
+                <!-- Enhanced Name Input -->
+                <div class="space-y-3">
+                  <label class="block text-right font-bold text-gray-700">
+                    <i class="fas fa-user ml-2 text-green-600"></i>
+                    الاسم الكامل *
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="أدخل اسمك الكامل"
+                    class="w-full p-4 border-2 border-gray-200 rounded-xl text-right focus:border-green-500 focus:outline-none transition-colors bg-white/80 backdrop-blur-sm"
+                    required
+                  />
+                </div>
+
+                <!-- Enhanced Phone Input -->
+                <div class="space-y-3">
+                  <label class="block text-right font-bold text-gray-700">
+                    <i class="fas fa-phone ml-2 text-green-600"></i>
+                    رقم الهاتف *
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="0555 12 34 56"
+                    class="w-full p-4 border-2 border-gray-200 rounded-xl text-right focus:border-green-500 focus:outline-none transition-colors bg-white/80 backdrop-blur-sm"
+                    required
+                  />
+                </div>
+
+                <!-- Enhanced Wilaya Select -->
+                <div class="space-y-3">
+                  <label class="block text-right font-bold text-gray-700">
+                    <i class="fas fa-map-marker-alt ml-2 text-green-600"></i>
+                    الولاية *
+                  </label>
+                  <select
+                    id="wilaya"
+                    class="w-full p-4 border-2 border-gray-200 rounded-xl text-right focus:border-green-500 focus:outline-none transition-colors bg-white/80 backdrop-blur-sm"
+                    required
+                  >
+                    <option value="">اختر الولاية</option>
+                  </select>
+                </div>
+
+                <!-- Enhanced Address Input -->
+                <div class="space-y-3">
+                  <label class="block text-right font-bold text-gray-700">
+                    <i class="fas fa-home ml-2 text-green-600"></i>
+                    العنوان التفصيلي *
+                  </label>
+                  <textarea
+                    id="address"
+                    placeholder="أدخل عنوانك التفصيلي (الشارع، الحي، نقاط مرجعية)"
+                    class="w-full p-4 border-2 border-gray-200 rounded-xl text-right h-24 focus:border-green-500 focus:outline-none transition-colors bg-white/80 backdrop-blur-sm"
+                    required
+                  ></textarea>
+                </div>
+
+                <!-- Enhanced Quantity Select -->
+                <div class="space-y-3">
+                  <label class="block text-right font-bold text-gray-700">
+                    <i class="fas fa-shopping-cart ml-2 text-green-600"></i>
+                    الكمية
+                  </label>
+                  <select
+                    id="quantity"
+                    class="w-full p-4 border-2 border-gray-200 rounded-xl text-right focus:border-green-500 focus:outline-none transition-colors bg-white/80 backdrop-blur-sm"
+                  >
+                    <option value="1">1 قطعة - 2,000 دج</option>
+                    <option value="2">2 قطعة - 4,000 دج</option>
+                    <option value="3">3 قطع - 6,000 دج</option>
+                    <option value="4">4 قطع - 8,000 دج</option>
+                    <option value="5">5 قطع - 10,000 دج</option>
+                  </select>
+                </div>
+
+                <!-- Enhanced Order Summary -->
+                <div
+                  id="orderSummary"
+                  class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl p-6 border-2 border-green-200 hidden"
+                >
+                  <h4 class="font-bold text-right text-xl mb-4 text-green-800">
+                    <i class="fas fa-receipt ml-2"></i>
+                    ملخص الطلب:
+                  </h4>
+                  <div class="space-y-3 text-lg">
+                    <div class="flex justify-between items-center">
+                      <span id="productPrice" class="font-bold text-green-700">2,000 دج</span>
+                      <span class="text-gray-700">المنتج</span>
+                    </div>
+                    <div class="flex justify-between items-center text-green-600">
+                      <span class="font-bold">مجاني</span>
+                      <span>التوصيل</span>
+                    </div>
+                    <hr class="border-green-300" />
+                    <div class="flex justify-between font-bold text-xl text-green-800">
+                      <span id="totalPrice">2,000 دج</span>
+                      <span>المجموع</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Enhanced Submit Button -->
+                <button
+                  type="submit"
+                  class="w-full bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold py-5 px-8 rounded-xl text-xl shadow-2xl hover:shadow-green-500/25 transition-all duration-300 transform hover:scale-105 neon-glow"
+                >
+                  <i class="fas fa-check-circle ml-2"></i>
+                  اطلب الآن - 2,000 دج
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Enhanced Benefits -->
+          <div class="space-y-6">
+            <!-- Special Offer -->
+            <div class="modern-card rounded-2xl p-8 bg-gradient-to-r from-red-50 to-pink-50 border-2 border-red-200">
+              <div class="text-center space-y-4">
+                <div class="inline-flex items-center gap-2 bg-red-500 text-white px-4 py-2 rounded-full font-bold">
+                  <i class="fas fa-fire animate-pulse"></i>
+                  عرض محدود
+                </div>
+                <h3 class="text-3xl font-bold text-red-700">خصم خاص 30%</h3>
+                <div class="text-2xl text-gray-600 line-through mb-2">السعر العادي: 3,000 دج</div>
+                <div class="text-5xl font-black gradient-text">2,000 دج فقط!</div>
+                <p class="text-red-600 font-medium">وفر 1,000 دج الآن!</p>
+              </div>
+            </div>
+
+            <!-- Service Features -->
+            <div class="grid gap-4">
+              <div class="modern-card p-6 rounded-xl hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <i class="fas fa-shipping-fast text-white text-lg"></i>
+                  </div>
+                  <div class="text-right">
+                    <h4 class="font-bold text-lg">توصيل مجاني وسريع</h4>
+                    <p class="text-gray-600">24-48 ساعة لكامل التراب الوطني</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-card p-6 rounded-xl hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-green-400 to-emerald-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <i class="fas fa-money-bill-wave text-white text-lg"></i>
+                  </div>
+                  <div class="text-right">
+                    <h4 class="font-bold text-lg">الدفع عند الاستلام</h4>
+                    <p class="text-gray-600">لا حاجة لدفع مقدم - آمن 100%</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-card p-6 rounded-xl hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-purple-400 to-pink-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <i class="fas fa-shield-alt text-white text-lg"></i>
+                  </div>
+                  <div class="text-right">
+                    <h4 class="font-bold text-lg">ضمان الجودة</h4>
+                    <p class="text-gray-600">إمكانية الإرجاع خلال 7 أيام</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-card p-6 rounded-xl hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <i class="fas fa-headset text-white text-lg"></i>
+                  </div>
+                  <div class="text-right">
+                    <h4 class="font-bold text-lg">دعم 24/7</h4>
+                    <p class="text-gray-600">خدمة عملاء متاحة دائماً</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="bg-gradient-to-br from-gray-900 via-green-900 to-emerald-900 text-white">
+      <!-- Main Footer Content -->
+      <div class="py-16 px-4">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
+            
+            <!-- Brand Section -->
+            <div class="space-y-6">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-r from-green-400 to-emerald-500 rounded-xl flex items-center justify-center">
+                  <i class="fas fa-leaf text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold gradient-text">SMART MISWAK</span>
+              </div>
+              <p class="text-green-100 leading-relaxed">
+                السواك الذكي - تقنية حديثة تلتقي مع التراث الإسلامي. 
+                نقدم أفضل منتجات العناية بالأسنان الطبيعية في الجزائر.
+              </p>
+              <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition-colors">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="space-y-6">
+              <h4 class="text-xl font-bold">روابط سريعة</h4>
+              <div class="space-y-3">
+                <a href="#hero" class="block text-green-200 hover:text-white transition-colors hover:translate-x-2 transform duration-300">
+                  <i class="fas fa-home ml-2"></i>الرئيسية
+                </a>
+                <a href="#features" class="block text-green-200 hover:text-white transition-colors hover:translate-x-2 transform duration-300">
+                  <i class="fas fa-star ml-2"></i>المميزات
+                </a>
+                <a href="#order-section" class="block text-green-200 hover:text-white transition-colors hover:translate-x-2 transform duration-300">
+                  <i class="fas fa-shopping-cart ml-2"></i>اطلب الآن
+                </a>
+                <a href="#" class="block text-green-200 hover:text-white transition-colors hover:translate-x-2 transform duration-300">
+                  <i class="fas fa-info-circle ml-2"></i>من نحن
+                </a>
+              </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="space-y-6">
+              <h4 class="text-xl font-bold">تواصل معنا</h4>
+              <div class="space-y-4">
+                <div class="flex items-center gap-3 text-green-200">
+                  <i class="fas fa-phone w-5"></i>
+                  <span>0555 12 34 56</span>
+                </div>
+                <div class="flex items-center gap-3 text-green-200">
+                  <i class="fas fa-envelope w-5"></i>
+                  <span>info@smartmiswak.dz</span>
+                </div>
+                <div class="flex items-center gap-3 text-green-200">
+                  <i class="fas fa-map-marker-alt w-5"></i>
+                  <span>جميع ولايات الجزائر</span>
+                </div>
+                <div class="flex items-center gap-3 text-green-200">
+                  <i class="fas fa-clock w-5"></i>
+                  <span>متاح 24/7</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Special Offer Box -->
+            <div class="bg-gradient-to-r from-green-600 to-emerald-600 p-6 rounded-2xl">
+              <h4 class="text-xl font-bold mb-4 text-center">عرض خاص!</h4>
+              <div class="text-center space-y-3">
+                <div class="text-3xl font-black text-yellow-300">2,000 دج</div>
+                <!--<div class="text-sm line-through text-green-200">بدلاً من 3,000 دج</div>-->
+                <button onclick="document.getElementById('order-section').scrollIntoView({ behavior: 'smooth' })"
+                        class="w-full bg-white text-green-700 font-bold py-3 px-4 rounded-xl hover:bg-green-50 transition-colors">
+                  اطلب الآن
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="border-t border-green-800 py-6 px-4">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-green-200 text-sm">
+              © <span id="currentYear"></span> Smart Miswak Algeria. جميع الحقوق محفوظة.
+            </div>
+            <div class="flex items-center gap-6 text-sm text-green-200">
+              <span class="flex items-center gap-2">
+                <i class="fas fa-star text-yellow-400"></i>
+                4.9/5 تقييم
+              </span>
+              <span>+10,000 عميل راضي</span>
+              <span>توصيل لكامل الوطن</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Enhanced JavaScript -->
+    <script>
+      // Set current year
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // Enhanced Wilayas array (all 58 wilayas)
+      const wilayas = [
+        "أدرار", "الشلف", "الأغواط", "أم البواقي", "باتنة", "بجاية", "بسكرة",
+        "بشار", "البليدة", "البويرة", "تمنراست", "تبسة", "تلمسان", "تيارت",
+        "تيزي وزو", "الجزائر العاصمة", "الجلفة", "جيجل", "سطيف", "سعيدة",
+        "سكيكدة", "سيدي بلعباس", "عنابة", "قالمة", "قسنطينة", "المدية",
+        "مستغانم", "المسيلة", "معسكر", "ورقلة", "وهران", "البيض", "إليزي",
+        "برج بوعريريج", "بومرداس", "الطارف", "تندوف", "تيسمسيلت", "الوادي",
+        "خنشلة", "سوق أهراس", "تيبازة", "ميلة", "عين الدفلى", "النعامة",
+        "عين تموشنت", "غرداية", "غليزان", "تيميمون", "برج باجي مختار",
+        "أولاد جلال", "بني عباس", "إن صالح", "إن قزام", "تقرت", "جانت",
+        "المغير", "المنيعة"
+      ];
+
+      // Populate wilaya dropdown with enhanced styling
+      const wilayaSelect = document.getElementById("wilaya");
+      wilayas.forEach((wilaya) => {
+        const option = document.createElement("option");
+        option.value = wilaya;
+        option.textContent = wilaya;
+        wilayaSelect.appendChild(option);
+      });
+
+      // Enhanced price calculation with animations
+      function calculatePrice() {
+        const quantity = parseInt(document.getElementById("quantity").value);
+        const wilaya = document.getElementById("wilaya").value;
+
+        if (wilaya) {
+          const productPrice = quantity * 2000;
+          const totalPrice = productPrice;
+
+          // Animate price changes
+          const productPriceEl = document.getElementById("productPrice");
+          const totalPriceEl = document.getElementById("totalPrice");
+          
+          productPriceEl.style.transform = "scale(1.1)";
+          totalPriceEl.style.transform = "scale(1.1)";
+          
+          setTimeout(() => {
+            productPriceEl.textContent = productPrice.toLocaleString() + " دج";
+            totalPriceEl.textContent = totalPrice.toLocaleString() + " دج";
+            
+            productPriceEl.style.transform = "scale(1)";
+            totalPriceEl.style.transform = "scale(1)";
+          }, 150);
+
+          document.getElementById("orderSummary").classList.remove("hidden");
+        }
+      }
+
+      // Event listeners
+      document.getElementById("quantity").addEventListener("change", calculatePrice);
+      document.getElementById("wilaya").addEventListener("change", calculatePrice);
+
+      // Enhanced form submission with better UX
+      const scriptURL = "https://script.google.com/macros/s/AKfycbxAiAhgNRI7z_bP4wZrWiOoOgUdzwK0twgCwG1V5eu97pM7m6tvzbkuzjSbsvFKja2d/exec";
+
+      document.getElementById("orderForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const submitBtn = e.target.querySelector('button[type="submit"]');
+        const originalText = submitBtn.innerHTML;
+        
+        // Show loading state
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin ml-2"></i>جاري الإرسال...';
+        submitBtn.disabled = true;
+
+        const formData = {
+          name: document.getElementById("name").value.trim(),
+          phone: document.getElementById("phone").value.trim(),
+          wilaya: document.getElementById("wilaya").value.trim(),
+          address: document.getElementById("address").value.trim(),
+          quantity: document.getElementById("quantity").value
+        };
+
+        const totalPrice = parseInt(formData.quantity) * 2000;
+
+        const params = new URLSearchParams({
+          name: formData.name,
+          phone: formData.phone,
+          wilaya: formData.wilaya,
+          address: formData.address,
+          quantity: formData.quantity,
+          price: totalPrice
+        });
+
+        fetch(`${scriptURL}?${params}`)
+          .then((res) => res.text())
+          .then((data) => {
+            // Success animation
+            submitBtn.innerHTML = '<i class="fas fa-check ml-2"></i>تم الإرسال بنجاح!';
+            submitBtn.className = submitBtn.className.replace('from-green-500 to-emerald-600', 'from-green-600 to-green-700');
+            
+            setTimeout(() => {
+              alert("✅ تم إرسال طلبكم بنجاح! سنتواصل معكم خلال 24 ساعة");
+              document.getElementById("orderForm").reset();
+              document.getElementById("orderSummary").classList.add("hidden");
+              
+              // Reset button
+              submitBtn.innerHTML = originalText;
+              submitBtn.disabled = false;
+              submitBtn.className = submitBtn.className.replace('from-green-600 to-green-700', 'from-green-500 to-emerald-600');
+            }, 2000);
+          })
+          .catch((err) => {
+            console.error("Fetch error:", err);
+            submitBtn.innerHTML = '<i class="fas fa-times ml-2"></i>حدث خطأ - حاول مرة أخرى';
+            submitBtn.className = submitBtn.className.replace('from-green-500 to-emerald-600', 'from-red-500 to-red-600');
+            
+            setTimeout(() => {
+              submitBtn.innerHTML = originalText;
+              submitBtn.disabled = false;
+              submitBtn.className = submitBtn.className.replace('from-red-500 to-red-600', 'from-green-500 to-emerald-600');
+            }, 3000);
+          });
+      });
+
+      // Smooth scrolling for all navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // Add scroll effect to navbar
+      window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 100) {
+          nav.classList.add('backdrop-blur-lg', 'bg-white/80');
+        } else {
+          nav.classList.remove('backdrop-blur-lg', 'bg-white/80');
+        }
+      });
+    </script>
+  </body>
+</html>
